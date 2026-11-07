@@ -1,0 +1,84 @@
+{
+  "owner": "Lovemore-Gakava",
+  "exclude": ["repo-index"],
+  "themes": [
+    {
+      "topic": "theme-concept-trials",
+      "title": "Concept-driven trials (USDM · M11 · AC/DC)",
+      "blurb": "The endpoint-first blueprint and the repos that align to it.",
+      "org_repos": []
+    },
+    {
+      "topic": "theme-tfl-ars",
+      "title": "TFL authoring & analysis results (ARS)",
+      "blurb": "Shells, output plans, specs and ARS tooling.",
+      "org_repos": [
+        "clymbclinical/siera",
+        "OpenTrialReporting/arsworks",
+        "OpenTrialReporting/torivumab-nsclc-301"
+      ]
+    },
+    {
+      "topic": "theme-trial-data",
+      "title": "Clinical trial data & registries",
+      "blurb": "Datasets, registry pipelines and clinical documents.",
+      "org_repos": [
+        "all-open-trials-collective/Understanding_Clinical_Regulatory_Submissions"
+      ]
+    },
+    {
+      "topic": "theme-safety-br-viz",
+      "title": "Safety & benefit-risk visualisation",
+      "blurb": "SafetyGraphics, BR-Visualization and VIS-SIG work.",
+      "org_repos": [
+        "SafetyGraphics/safetyGraphics",
+        "SafetyGraphics/safetyCharts",
+        "SafetyGraphics/nepExplorer",
+        "SafetyGraphics/hep-explorer",
+        "SafetyGraphics/qtexplorer",
+        "SafetyGraphics/safetyProfile",
+        "SafetyGraphics/volcanoPlot",
+        "SafetyGraphics/safetyData",
+        "SafetyGraphics/SafetyGraphics.github.io",
+        "BR-Visualization/brcharts",
+        "BR-Visualization/brdevs",
+        "BR-Visualization/br-visualization",
+        "BR-Visualization/value-judgement-clinical-evidence",
+        "BR-Visualization/.github",
+        "VIS-SIG/Wonderful-Wednesdays",
+        "VIS-SIG/blog"
+      ]
+    },
+    {
+      "topic": "theme-community",
+      "title": "Community, working groups & teaching",
+      "blurb": "PHUSE projects, learning groups and workshops.",
+      "org_repos": [
+        "phuse-org/adrgOS",
+        "phuse-org/OSDocuMeta",
+        "SLALR/sunday-r-learning",
+        "SafetyGraphics/RPharma2021-Workshop",
+        "VIS-SIG/Scientific-Meeting"
+      ]
+    },
+    {
+      "topic": "theme-ai-homelab",
+      "title": "AI tooling & homelab",
+      "blurb": "Nova, agent configs and knowledge systems.",
+      "org_repos": []
+    },
+    {
+      "topic": "theme-personal",
+      "title": "Personal & business projects",
+      "blurb": "",
+      "org_repos": []
+    },
+    {
+      "topic": "theme-archive",
+      "title": "Learning & archive",
+      "blurb": "Courses, experiments and forks. Archived repos land here automatically.",
+      "collapsed": true,
+      "org_repos": []
+    }
+  ]
+}
