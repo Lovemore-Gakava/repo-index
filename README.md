@@ -1,6 +1,6 @@
 # My repos by theme
 
-_Generated 2026-11-07 12:48 UTC from `theme-*` topics. Don't edit by hand: change a repo's topics or `themes.json`, then re-run the workflow._
+_Generated 2026-11-09 05:23 UTC from `theme-*` topics. Don't edit by hand: change a repo's topics or `themes.json`, then re-run the workflow._
 
 🔒 private · 🍴 fork · 🗄️ archived
 
@@ -14,8 +14,8 @@ The endpoint-first blueprint and the repos that align to it.
 
 | Repo | Description | Lang | Last push |
 |---|---|---|---|
-| [acdc-engine-walkthrough](https://github.com/Lovemore-Gakava/acdc-engine-walkthrough) | CDISC’s AC/DC engine run step by step on TORIVA-LUNG 301: every input, decision and intermediate result shown. | R | 2026-11-06 |
-| [endpoint-first](https://github.com/Lovemore-Gakava/endpoint-first) 🔒 |  |  | 2026-11-06 |
+| [endpoint-first](https://github.com/Lovemore-Gakava/endpoint-first) 🔒 |  |  | 2026-11-08 |
+| [acdc-engine-walkthrough](https://github.com/Lovemore-Gakava/acdc-engine-walkthrough) | CDISC’s AC/DC engine run step by step on TORIVA-LUNG 301: every input, decision and intermediate result shown. | R | 2026-11-08 |
 | [usdm-acdc-quickstart](https://github.com/Lovemore-Gakava/usdm-acdc-quickstart) | Run CDISC's Analysis Concepts app yourself and take one endpoint from protocol to an executed result. Pinned versions; about an hour. | Python | 2026-11-04 |
 | [usdm-acdc-in-practice](https://github.com/Lovemore-Gakava/usdm-acdc-in-practice) |  | Python | 2026-11-04 |
 | [standards-kb](https://github.com/Lovemore-Gakava/standards-kb) 🔒 |  |  | 2026-10-10 |
@@ -115,8 +115,8 @@ Nova, agent configs and knowledge systems.
 
 | Repo | Description | Lang | Last push |
 |---|---|---|---|
-| [second-brain](https://github.com/Lovemore-Gakava/second-brain) 🔒 |  | Python | 2026-11-07 |
-| [nova-infra](https://github.com/Lovemore-Gakava/nova-infra) 🔒 |  | Shell | 2026-11-04 |
+| [nova-infra](https://github.com/Lovemore-Gakava/nova-infra) 🔒 |  | Shell | 2026-11-09 |
+| [second-brain](https://github.com/Lovemore-Gakava/second-brain) 🔒 |  | Python | 2026-11-08 |
 | [nova-workspace](https://github.com/Lovemore-Gakava/nova-workspace) 🔒 |  | R | 2026-11-01 |
 | [claude-config](https://github.com/Lovemore-Gakava/claude-config) 🔒 |  |  | 2026-09-20 |
 | [glass-box-blueprint](https://github.com/Lovemore-Gakava/glass-box-blueprint) | A practitioner's journey building local AI agents with Ollama + CrewAI. Companion Quarto book: The Glass Box Blueprint. (Work in progress.) | Python | 2026-07-12 |
