@@ -1,10 +1,19 @@
 # My repos by theme
 
-_Generated 2026-11-09 05:23 UTC from `theme-*` topics. Don't edit by hand: change a repo's topics or `themes.json`, then re-run the workflow._
+_Generated 2026-11-16 05:24 UTC from `theme-*` topics. Don't edit by hand: change a repo's topics or `themes.json`, then re-run the workflow._
 
 🔒 private · 🍴 fork · 🗄️ archived
 
 **Jump to:** [Concept-driven trials](#concept-driven-trials-usdm--m11--acdc) · [TFL authoring & analysis results](#tfl-authoring--analysis-results-ars) · [Clinical trial data & registries](#clinical-trial-data--registries) · [Safety & benefit-risk visualisation](#safety--benefit-risk-visualisation) · [Community, working groups & teaching](#community-working-groups--teaching) · [AI tooling & homelab](#ai-tooling--homelab) · [Personal & business projects](#personal--business-projects) · [Learning & archive](#learning--archive)
+
+## ⚠️ Untagged
+
+Add a `theme-*` topic to these so they find their section.
+
+| Repo | Description | Lang | Last push |
+|---|---|---|---|
+| [phuse-eu-2026-et10-demo](https://github.com/Lovemore-Gakava/phuse-eu-2026-et10-demo) | Demo for the PHUSE EU Connect 2026 talk "Specification-to-TLF in R" (session ET10). It follows one synthetic demographics table from a static shell to a table with computed numbers. All content is synthetic. | HTML | 2026-11-15 |
+| [PHUSE-EU-Connect-2026-pre-et10](https://github.com/Lovemore-Gakava/PHUSE-EU-Connect-2026-pre-et10) 🔒 |  |  | 2026-11-15 |
 
 ## Concept-driven trials (USDM · M11 · AC/DC)
 
@@ -115,8 +124,8 @@ Nova, agent configs and knowledge systems.
 
 | Repo | Description | Lang | Last push |
 |---|---|---|---|
-| [nova-infra](https://github.com/Lovemore-Gakava/nova-infra) 🔒 |  | Shell | 2026-11-09 |
-| [second-brain](https://github.com/Lovemore-Gakava/second-brain) 🔒 |  | Python | 2026-11-08 |
+| [second-brain](https://github.com/Lovemore-Gakava/second-brain) 🔒 |  | Python | 2026-11-15 |
+| [nova-infra](https://github.com/Lovemore-Gakava/nova-infra) 🔒 |  | Shell | 2026-11-15 |
 | [nova-workspace](https://github.com/Lovemore-Gakava/nova-workspace) 🔒 |  | R | 2026-11-01 |
 | [claude-config](https://github.com/Lovemore-Gakava/claude-config) 🔒 |  |  | 2026-09-20 |
 | [glass-box-blueprint](https://github.com/Lovemore-Gakava/glass-box-blueprint) | A practitioner's journey building local AI agents with Ollama + CrewAI. Companion Quarto book: The Glass Box Blueprint. (Work in progress.) | Python | 2026-07-12 |
