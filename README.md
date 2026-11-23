@@ -1,6 +1,6 @@
 # My repos by theme
 
-_Generated 2026-11-16 05:24 UTC from `theme-*` topics. Don't edit by hand: change a repo's topics or `themes.json`, then re-run the workflow._
+_Generated 2026-11-23 05:25 UTC from `theme-*` topics. Don't edit by hand: change a repo's topics or `themes.json`, then re-run the workflow._
 
 🔒 private · 🍴 fork · 🗄️ archived
 
@@ -12,7 +12,7 @@ Add a `theme-*` topic to these so they find their section.
 
 | Repo | Description | Lang | Last push |
 |---|---|---|---|
-| [phuse-eu-2026-et10-demo](https://github.com/Lovemore-Gakava/phuse-eu-2026-et10-demo) | Demo for the PHUSE EU Connect 2026 talk "Specification-to-TLF in R" (session ET10). It follows one synthetic demographics table from a static shell to a table with computed numbers. All content is synthetic. | HTML | 2026-11-15 |
+| [phuse-eu-2026-et10-demo](https://github.com/Lovemore-Gakava/phuse-eu-2026-et10-demo) | Demo for the PHUSE EU Connect 2026 talk "Specification-to-TLF in R" (session ET10). It follows one synthetic demographics table from a static shell to a table with computed numbers. All content is synthetic. | HTML | 2026-11-17 |
 | [PHUSE-EU-Connect-2026-pre-et10](https://github.com/Lovemore-Gakava/PHUSE-EU-Connect-2026-pre-et10) 🔒 |  |  | 2026-11-15 |
 
 ## Concept-driven trials (USDM · M11 · AC/DC)
@@ -23,11 +23,11 @@ The endpoint-first blueprint and the repos that align to it.
 
 | Repo | Description | Lang | Last push |
 |---|---|---|---|
+| [standards-kb](https://github.com/Lovemore-Gakava/standards-kb) 🔒 |  |  | 2026-11-21 |
 | [endpoint-first](https://github.com/Lovemore-Gakava/endpoint-first) 🔒 |  |  | 2026-11-08 |
 | [acdc-engine-walkthrough](https://github.com/Lovemore-Gakava/acdc-engine-walkthrough) | CDISC’s AC/DC engine run step by step on TORIVA-LUNG 301: every input, decision and intermediate result shown. | R | 2026-11-08 |
 | [usdm-acdc-quickstart](https://github.com/Lovemore-Gakava/usdm-acdc-quickstart) | Run CDISC's Analysis Concepts app yourself and take one endpoint from protocol to an executed result. Pinned versions; about an hour. | Python | 2026-11-04 |
 | [usdm-acdc-in-practice](https://github.com/Lovemore-Gakava/usdm-acdc-in-practice) |  | Python | 2026-11-04 |
-| [standards-kb](https://github.com/Lovemore-Gakava/standards-kb) 🔒 |  |  | 2026-10-10 |
 | [standards-agent](https://github.com/Lovemore-Gakava/standards-agent) 🔒 |  | Python | 2026-10-10 |
 
 ## TFL authoring & analysis results (ARS)
@@ -124,9 +124,9 @@ Nova, agent configs and knowledge systems.
 
 | Repo | Description | Lang | Last push |
 |---|---|---|---|
-| [second-brain](https://github.com/Lovemore-Gakava/second-brain) 🔒 |  | Python | 2026-11-15 |
-| [nova-infra](https://github.com/Lovemore-Gakava/nova-infra) 🔒 |  | Shell | 2026-11-15 |
-| [nova-workspace](https://github.com/Lovemore-Gakava/nova-workspace) 🔒 |  | R | 2026-11-01 |
+| [nova-workspace](https://github.com/Lovemore-Gakava/nova-workspace) 🔒 |  | R | 2026-11-22 |
+| [second-brain](https://github.com/Lovemore-Gakava/second-brain) 🔒 |  | Python | 2026-11-22 |
+| [nova-infra](https://github.com/Lovemore-Gakava/nova-infra) 🔒 |  | Shell | 2026-11-22 |
 | [claude-config](https://github.com/Lovemore-Gakava/claude-config) 🔒 |  |  | 2026-09-20 |
 | [glass-box-blueprint](https://github.com/Lovemore-Gakava/glass-box-blueprint) | A practitioner's journey building local AI agents with Ollama + CrewAI. Companion Quarto book: The Glass Box Blueprint. (Work in progress.) | Python | 2026-07-12 |
 | [ai-agents-5day-google](https://github.com/Lovemore-Gakava/ai-agents-5day-google) 🔒 | Code and notes from Google's 5-Day AI Agents Intensive (June 2026) — agents & vibe coding, tools & interoperability, agent skills & memory, security & evaluation, and spec-driven production deployment. | Python | 2026-06-21 |
