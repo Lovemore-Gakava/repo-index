@@ -1,6 +1,6 @@
 # My repos by theme
 
-_Generated 2026-11-23 05:25 UTC from `theme-*` topics. Don't edit by hand: change a repo's topics or `themes.json`, then re-run the workflow._
+_Generated 2026-11-30 05:26 UTC from `theme-*` topics. Don't edit by hand: change a repo's topics or `themes.json`, then re-run the workflow._
 
 🔒 private · 🍴 fork · 🗄️ archived
 
@@ -12,6 +12,7 @@ Add a `theme-*` topic to these so they find their section.
 
 | Repo | Description | Lang | Last push |
 |---|---|---|---|
+| [method-binding](https://github.com/Lovemore-Gakava/method-binding) 🔒 |  |  | 2026-11-23 |
 | [phuse-eu-2026-et10-demo](https://github.com/Lovemore-Gakava/phuse-eu-2026-et10-demo) | Demo for the PHUSE EU Connect 2026 talk "Specification-to-TLF in R" (session ET10). It follows one synthetic demographics table from a static shell to a table with computed numbers. All content is synthetic. | HTML | 2026-11-17 |
 | [PHUSE-EU-Connect-2026-pre-et10](https://github.com/Lovemore-Gakava/PHUSE-EU-Connect-2026-pre-et10) 🔒 |  |  | 2026-11-15 |
 
@@ -124,9 +125,9 @@ Nova, agent configs and knowledge systems.
 
 | Repo | Description | Lang | Last push |
 |---|---|---|---|
+| [nova-infra](https://github.com/Lovemore-Gakava/nova-infra) 🔒 |  | Shell | 2026-11-30 |
+| [second-brain](https://github.com/Lovemore-Gakava/second-brain) 🔒 |  | Python | 2026-11-27 |
 | [nova-workspace](https://github.com/Lovemore-Gakava/nova-workspace) 🔒 |  | R | 2026-11-22 |
-| [second-brain](https://github.com/Lovemore-Gakava/second-brain) 🔒 |  | Python | 2026-11-22 |
-| [nova-infra](https://github.com/Lovemore-Gakava/nova-infra) 🔒 |  | Shell | 2026-11-22 |
 | [claude-config](https://github.com/Lovemore-Gakava/claude-config) 🔒 |  |  | 2026-09-20 |
 | [glass-box-blueprint](https://github.com/Lovemore-Gakava/glass-box-blueprint) | A practitioner's journey building local AI agents with Ollama + CrewAI. Companion Quarto book: The Glass Box Blueprint. (Work in progress.) | Python | 2026-07-12 |
 | [ai-agents-5day-google](https://github.com/Lovemore-Gakava/ai-agents-5day-google) 🔒 | Code and notes from Google's 5-Day AI Agents Intensive (June 2026) — agents & vibe coding, tools & interoperability, agent skills & memory, security & evaluation, and spec-driven production deployment. | Python | 2026-06-21 |
